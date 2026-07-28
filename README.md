@@ -1,16 +1,24 @@
-# React + Vite
+# Guide des React Hooks & TodoList ⚓
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Projet d'application web développée avec **React** et **Vite**, comprenant un guide interactif des Hooks officiels et une application de gestion de tâches (TodoList).
 
-Currently, two official plugins are available:
+## 🚀 Fonctionnalités
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 📖 **Guide des Hooks** : Explication, cas d'usage et exemples de code pour les principaux Hooks (`useState`, `useEffect`, `useContext`, etc.).
+- 📝 **TodoList** : Gestion dynamique de tâches.
+- 🔀 **Navigation** : Routage multi-pages géré avec `react-router-dom`.
 
-## React Compiler
+## 🛠️ Technologies utilisées
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** (avec Vite)
+- **React Router DOM**
+- **JavaScript / JSX**
+- **CSS / Inline Styles**
 
-## Expanding the Oxlint configuration
+## 💻 Installation & Lancement local
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Pour faire tourner ce projet sur votre machine :
+
+1. **Cloner le dépôt :**
+   ```bash
+   git clone [https://github.com/votre-pseudo/nom-de-votre-repo.git](https://github.com/votre-pseudo/nom-de-votre-repo.git)
